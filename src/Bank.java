@@ -11,10 +11,6 @@ public class Bank {
 
     static void main() {
 
-
-
-
-
         while(estaRodando){
             System.out.println("**************************");
             System.out.println("Bem-Vindo ao Alura Banking");
@@ -38,10 +34,7 @@ public class Bank {
                 case 5 -> estaRodando = false;
                 default -> System.out.println("Escolha inválida");
             }
-
-
         }
-
     }
 
     static void getDados(){
@@ -86,8 +79,8 @@ public class Bank {
         } else {
             System.out.println("quantia de: " + quantia + " retirada com sucesso!");
         }
-
         return quantia;
+
     }
 }
 
